@@ -9,7 +9,7 @@
 </div>
 
 <p align="center">
-I'm a developer who enjoys building things for the web, mobile, and games
+I'm a developer who enjoys building things for the web, mobile, and games.
 </p>
 <br>
 <p align="center">
