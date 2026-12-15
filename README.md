@@ -107,7 +107,11 @@ Outside of coding, I'm a musician, gamer, and aspiring Precision Agriculture Spe
 
 <div align="center">
 
-#techstack here
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,java,cs,cpp,py,php"/><br>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,html,tailwind,nodejs,laravel,symfony,postgres"/><br>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=android,unity,godot,dotnet,vscode,arduino,robloxstudio" />
+</p>
 
 </div>
 
