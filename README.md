@@ -29,7 +29,6 @@ Outside of coding, I'm a musician, gamer, and aspiring Precision Agriculture Spe
 </p>
 
 <br>
-<br>
 <p align = "center"><i><b>Soli Deo Gloria</p></i></b>
 <br>
 
@@ -108,9 +107,9 @@ Outside of coding, I'm a musician, gamer, and aspiring Precision Agriculture Spe
 <div align="center">
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,java,cs,cpp,py,php"/><br>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,html,tailwind,nodejs,laravel,symfony,postgres"/><br>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=android,unity,godot,dotnet,vscode,arduino,robloxstudio" />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,cs,cpp,py,php" alt="TypeScript, JavaScript, Java, C#, C++, Python, PHP" /><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,tailwind,nodejs,laravel,symfony,postgres" alt="React, Next.js, HTML, Tailwind, Node.js, Laravel, Symfony, PostgreSQL" /><br>
+  <img src="https://skillicons.dev/icons?i=androidstudio,unity,godot,dotnet,vscode,arduino,robloxstudio" alt="Unity, Godot, .NET, VS Code, Arduino, Roblox Studio" />
 </p>
 
 </div>
@@ -122,6 +121,8 @@ Outside of coding, I'm a musician, gamer, and aspiring Precision Agriculture Spe
 <i>“Simplicity and elegance are unpopular because they require hard work and discipline to achieve and education to be appreciated.” </i>
 
 <b><i>-Edsger W. Dijkstra</b></i>
+
+<br>
 
 <img
   width="100%"
