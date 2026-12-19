@@ -9,11 +9,11 @@
 </div>
 
 <p align="center">
-I'm a developer who enjoys building things for the web, mobile, and games
+I'm a developer who enjoys building things for the web, mobile, and games.
 </p>
 <br>
 <p align="center">
-Outside of coding, I'm a musician, gamer, and aspiring Precision Agriculture Specialist. I'm also learning CSG modeling and environment art to bring more creative ideas to life
+Outside of coding, I'm a musician, gamer, and aspiring Precision Agriculture Specialist. I'm also learning CSG modeling and environment art to bring more creative ideas to life.
 </p>
 
 <br>
